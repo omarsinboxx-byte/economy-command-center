@@ -1,27 +1,27 @@
 {
-  "startedAt": "2026-11-27T20:30:52Z",
+  "startedAt": "2026-11-28T19:24:50Z",
   "datasets": {
     "economy": {
       "status": "ok",
-      "lastChecked": "2026-11-27T20:30:56Z",
+      "lastChecked": "2026-11-28T19:24:53Z",
       "updatedItems": 14,
       "errors": []
     },
     "futures": {
       "status": "ok",
-      "lastChecked": "2026-11-27T20:31:02Z",
+      "lastChecked": "2026-11-28T19:24:58Z",
       "updatedItems": 20,
       "errors": []
     },
     "rates": {
       "status": "ok",
-      "lastChecked": "2026-11-27T20:31:02Z",
+      "lastChecked": "2026-11-28T19:24:58Z",
       "updatedItems": 4,
       "errors": [],
       "note": "HYSA/CD/card/auto/HELOC stay as reference snapshots until a durable provider is configured."
     }
   },
-  "updated": "2026-11-27T20:31:02Z",
-  "completedAt": "2026-11-27T20:31:02Z",
+  "updated": "2026-11-28T19:24:58Z",
+  "completedAt": "2026-11-28T19:24:58Z",
   "overall": "ok"
 }
