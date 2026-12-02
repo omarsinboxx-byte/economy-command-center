@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-01T00:46:34Z",
+  "updated": "2026-12-02T09:54:31Z",
   "rates": {
     "3-Month Treasury": {
       "name": "3-Month Treasury",
-      "rate": 4.35,
-      "date": "2026-11-27",
+      "rate": 4.32,
+      "date": "2026-11-30",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-      "lastChecked": "2026-12-01T00:46:34Z",
+      "lastChecked": "2026-12-02T09:54:31Z",
       "status": "current"
     },
     "1-Year Treasury": {
       "name": "1-Year Treasury",
-      "rate": 4.61,
-      "date": "2026-11-27",
+      "rate": 4.64,
+      "date": "2026-11-30",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS1",
-      "lastChecked": "2026-12-01T00:46:34Z",
+      "lastChecked": "2026-12-02T09:54:31Z",
       "status": "current"
     },
     "2-Year Treasury": {
       "name": "2-Year Treasury",
-      "rate": 4.69,
-      "date": "2026-11-27",
+      "rate": 4.74,
+      "date": "2026-11-30",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "lastChecked": "2026-12-01T00:46:34Z",
+      "lastChecked": "2026-12-02T09:54:31Z",
       "status": "current"
     },
     "30-Year Mortgage": {
@@ -30,7 +30,7 @@
       "rate": 7.21,
       "date": "2026-11-25",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
-      "lastChecked": "2026-12-01T00:46:34Z",
+      "lastChecked": "2026-12-02T09:54:31Z",
       "status": "current"
     }
   }
