@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:02:15Z",
+  "updated": "2026-12-08T22:54:04Z",
   "contracts": {
     "CL": {
       "symbol": "CL",
@@ -528,8 +528,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:09Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:53:59Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "BZ": {
       "symbol": "BZ",
@@ -1058,8 +1059,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:10Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:53:59Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "NG": {
       "symbol": "NG",
@@ -1588,8 +1590,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/NG%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:10Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:00Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "RB": {
       "symbol": "RB",
@@ -2118,8 +2121,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/RB%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:10Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:00Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "HO": {
       "symbol": "HO",
@@ -2648,8 +2652,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/HO%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:10Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:00Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "GC": {
       "symbol": "GC",
@@ -3178,8 +3183,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:11Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:00Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "SI": {
       "symbol": "SI",
@@ -3708,8 +3714,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:11Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:01Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "HG": {
       "symbol": "HG",
@@ -4238,8 +4245,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:11Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:01Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "PL": {
       "symbol": "PL",
@@ -4768,8 +4776,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/PL%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:12Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:01Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "ES": {
       "symbol": "ES",
@@ -5298,8 +5307,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:12Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:01Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "NQ": {
       "symbol": "NQ",
@@ -5828,8 +5838,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:12Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:02Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "YM": {
       "symbol": "YM",
@@ -6358,8 +6369,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/YM%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:13Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:02Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "RTY": {
       "symbol": "RTY",
@@ -6888,8 +6900,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/RTY%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:13Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:02Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "ZT": {
       "symbol": "ZT",
@@ -7418,8 +7431,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZT%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:13Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:02Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "ZN": {
       "symbol": "ZN",
@@ -7948,8 +7962,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZN%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:13Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:02Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "ZB": {
       "symbol": "ZB",
@@ -8478,8 +8493,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZB%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:14Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:03Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "DX": {
       "symbol": "DX",
@@ -9008,8 +9024,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:14Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:03Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "ZC": {
       "symbol": "ZC",
@@ -9538,8 +9555,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:14Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:03Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "ZW": {
       "symbol": "ZW",
@@ -10068,8 +10086,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:15Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:03Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "ZS": {
       "symbol": "ZS",
@@ -10598,8 +10617,9 @@
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZS%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-08T01:02:15Z",
-      "status": "current"
+      "lastChecked": "2026-12-08T22:54:03Z",
+      "status": "warning",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   }
 }
