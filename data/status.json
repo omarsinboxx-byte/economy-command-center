@@ -1,48 +1,27 @@
 {
-  "startedAt": "2026-12-08T22:53:57Z",
+  "startedAt": "2026-12-10T02:03:56Z",
   "datasets": {
     "economy": {
       "status": "ok",
-      "lastChecked": "2026-12-08T22:53:59Z",
+      "lastChecked": "2026-12-10T02:03:59Z",
       "updatedItems": 14,
       "errors": []
     },
     "futures": {
-      "status": "partial",
-      "lastChecked": "2026-12-08T22:54:04Z",
-      "updatedItems": 0,
-      "errors": [
-        "CL: HTTP Error 429: Too Many Requests",
-        "BZ: HTTP Error 429: Too Many Requests",
-        "NG: HTTP Error 429: Too Many Requests",
-        "RB: HTTP Error 429: Too Many Requests",
-        "HO: HTTP Error 429: Too Many Requests",
-        "GC: HTTP Error 429: Too Many Requests",
-        "SI: HTTP Error 429: Too Many Requests",
-        "HG: HTTP Error 429: Too Many Requests",
-        "PL: HTTP Error 429: Too Many Requests",
-        "ES: HTTP Error 429: Too Many Requests",
-        "NQ: HTTP Error 429: Too Many Requests",
-        "YM: HTTP Error 429: Too Many Requests",
-        "RTY: HTTP Error 429: Too Many Requests",
-        "ZT: HTTP Error 429: Too Many Requests",
-        "ZN: HTTP Error 429: Too Many Requests",
-        "ZB: HTTP Error 429: Too Many Requests",
-        "DX: HTTP Error 429: Too Many Requests",
-        "ZC: HTTP Error 429: Too Many Requests",
-        "ZW: HTTP Error 429: Too Many Requests",
-        "ZS: HTTP Error 429: Too Many Requests"
-      ]
+      "status": "ok",
+      "lastChecked": "2026-12-10T02:04:05Z",
+      "updatedItems": 20,
+      "errors": []
     },
     "rates": {
       "status": "ok",
-      "lastChecked": "2026-12-08T22:54:04Z",
+      "lastChecked": "2026-12-10T02:04:05Z",
       "updatedItems": 4,
       "errors": [],
       "note": "HYSA/CD/card/auto/HELOC stay as reference snapshots until a durable provider is configured."
     }
   },
-  "updated": "2026-12-08T22:54:04Z",
-  "completedAt": "2026-12-08T22:54:04Z",
-  "overall": "partial"
+  "updated": "2026-12-10T02:04:05Z",
+  "completedAt": "2026-12-10T02:04:05Z",
+  "overall": "ok"
 }
