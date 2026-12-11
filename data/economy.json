@@ -1,17 +1,13 @@
 {
-  "updated": "2026-12-10T02:03:59Z",
+  "updated": "2026-12-11T05:06:24Z",
   "series": {
     "CPIAUCSL": {
       "id": "CPIAUCSL",
       "name": "Consumer Price Index",
-      "date": "2026-10-01",
-      "latest": 337.476,
-      "previous": 336.298,
+      "date": "2026-11-01",
+      "latest": 337.196,
+      "previous": 337.476,
       "history": [
-        {
-          "date": "1991-10-01",
-          "value": 137.2
-        },
         {
           "date": "1991-11-01",
           "value": 137.8
@@ -1687,10 +1683,14 @@
         {
           "date": "2026-10-01",
           "value": 337.476
+        },
+        {
+          "date": "2026-11-01",
+          "value": 337.196
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-      "lastChecked": "2026-12-10T02:03:56Z",
+      "lastChecked": "2026-12-11T05:04:25Z",
       "status": "current"
     },
     "UNRATE": {
@@ -3382,7 +3382,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
-      "lastChecked": "2026-12-10T02:03:56Z",
+      "lastChecked": "2026-12-11T05:04:34Z",
       "status": "current"
     },
     "PAYEMS": {
@@ -5074,20 +5074,16 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
-      "lastChecked": "2026-12-10T02:03:57Z",
+      "lastChecked": "2026-12-11T05:04:42Z",
       "status": "current"
     },
     "ICSA": {
       "id": "ICSA",
       "name": "Initial Jobless Claims",
-      "date": "2026-11-28",
-      "latest": 181000.0,
-      "previous": 191000.0,
+      "date": "2026-12-05",
+      "latest": 193000.0,
+      "previous": 181000.0,
       "history": [
-        {
-          "date": "2018-11-17",
-          "value": 225000.0
-        },
         {
           "date": "2018-11-24",
           "value": 237000.0
@@ -6763,23 +6759,23 @@
         {
           "date": "2026-11-28",
           "value": 181000.0
+        },
+        {
+          "date": "2026-12-05",
+          "value": 193000.0
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
-      "lastChecked": "2026-12-10T02:03:57Z",
+      "lastChecked": "2026-12-11T05:04:52Z",
       "status": "current"
     },
     "DFF": {
       "id": "DFF",
       "name": "Effective Fed Funds Rate",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "latest": 3.89,
       "previous": 3.89,
       "history": [
-        {
-          "date": "2025-10-15",
-          "value": 4.1
-        },
         {
           "date": "2025-10-16",
           "value": 4.11
@@ -8455,23 +8451,23 @@
         {
           "date": "2026-12-08",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.89
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
-      "lastChecked": "2026-12-10T02:03:57Z",
+      "lastChecked": "2026-12-11T05:05:02Z",
       "status": "current"
     },
     "DGS3MO": {
       "id": "DGS3MO",
       "name": "3-Month Treasury Yield",
-      "date": "2026-12-08",
-      "latest": 4.37,
+      "date": "2026-12-09",
+      "latest": 4.38,
       "previous": 4.37,
       "history": [
-        {
-          "date": "2025-04-03",
-          "value": 4.31
-        },
         {
           "date": "2025-04-04",
           "value": 4.28
@@ -10147,23 +10143,23 @@
         {
           "date": "2026-12-08",
           "value": 4.37
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.38
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-      "lastChecked": "2026-12-10T02:03:57Z",
+      "lastChecked": "2026-12-11T05:05:11Z",
       "status": "current"
     },
     "DGS1": {
       "id": "DGS1",
       "name": "1-Year Treasury Yield",
-      "date": "2026-12-08",
-      "latest": 4.71,
-      "previous": 4.68,
+      "date": "2026-12-09",
+      "latest": 4.7,
+      "previous": 4.71,
       "history": [
-        {
-          "date": "2025-04-03",
-          "value": 3.92
-        },
         {
           "date": "2025-04-04",
           "value": 3.86
@@ -11839,23 +11835,23 @@
         {
           "date": "2026-12-08",
           "value": 4.71
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.7
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS1",
-      "lastChecked": "2026-12-10T02:03:57Z",
+      "lastChecked": "2026-12-11T05:05:19Z",
       "status": "current"
     },
     "DGS2": {
       "id": "DGS2",
       "name": "2-Year Treasury Yield",
-      "date": "2026-12-08",
-      "latest": 4.83,
-      "previous": 4.79,
+      "date": "2026-12-09",
+      "latest": 4.78,
+      "previous": 4.83,
       "history": [
-        {
-          "date": "2025-04-03",
-          "value": 3.71
-        },
         {
           "date": "2025-04-04",
           "value": 3.68
@@ -13531,23 +13527,23 @@
         {
           "date": "2026-12-08",
           "value": 4.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.78
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "lastChecked": "2026-12-10T02:03:58Z",
+      "lastChecked": "2026-12-11T05:05:29Z",
       "status": "current"
     },
     "DGS10": {
       "id": "DGS10",
       "name": "10-Year Treasury Yield",
-      "date": "2026-12-08",
-      "latest": 5.01,
+      "date": "2026-12-09",
+      "latest": 4.92,
       "previous": 5.01,
       "history": [
-        {
-          "date": "2025-04-03",
-          "value": 4.06
-        },
         {
           "date": "2025-04-04",
           "value": 4.01
@@ -15223,23 +15219,23 @@
         {
           "date": "2026-12-08",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.92
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "lastChecked": "2026-12-10T02:03:58Z",
+      "lastChecked": "2026-12-11T05:05:37Z",
       "status": "current"
     },
     "MORTGAGE30US": {
       "id": "MORTGAGE30US",
       "name": "30-Year Mortgage Rate",
-      "date": "2026-12-03",
-      "latest": 7.21,
+      "date": "2026-12-10",
+      "latest": 7.23,
       "previous": 7.21,
       "history": [
-        {
-          "date": "2018-11-21",
-          "value": 4.81
-        },
         {
           "date": "2018-11-29",
           "value": 4.81
@@ -16915,10 +16911,14 @@
         {
           "date": "2026-12-03",
           "value": 7.21
+        },
+        {
+          "date": "2026-12-10",
+          "value": 7.23
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
-      "lastChecked": "2026-12-10T02:03:58Z",
+      "lastChecked": "2026-12-11T05:05:46Z",
       "status": "current"
     },
     "HOUST": {
@@ -18610,7 +18610,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
-      "lastChecked": "2026-12-10T02:03:58Z",
+      "lastChecked": "2026-12-11T05:05:56Z",
       "status": "current"
     },
     "DCOILWTICO": {
@@ -20302,7 +20302,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
-      "lastChecked": "2026-12-10T02:03:58Z",
+      "lastChecked": "2026-12-11T05:06:06Z",
       "status": "current"
     },
     "DTWEXBGS": {
@@ -21994,20 +21994,16 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-      "lastChecked": "2026-12-10T02:03:59Z",
+      "lastChecked": "2026-12-11T05:06:14Z",
       "status": "current"
     },
     "VIXCLS": {
       "id": "VIXCLS",
       "name": "VIX",
-      "date": "2026-12-08",
-      "latest": 21.83,
-      "previous": 23.26,
+      "date": "2026-12-09",
+      "latest": 20.73,
+      "previous": 21.83,
       "history": [
-        {
-          "date": "2025-04-25",
-          "value": 24.84
-        },
         {
           "date": "2025-04-28",
           "value": 25.15
@@ -23683,10 +23679,14 @@
         {
           "date": "2026-12-08",
           "value": 21.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 20.73
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "lastChecked": "2026-12-10T02:03:59Z",
+      "lastChecked": "2026-12-11T05:06:23Z",
       "status": "current"
     }
   }
