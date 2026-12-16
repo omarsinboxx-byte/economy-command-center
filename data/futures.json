@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:29:27Z",
+  "updated": "2026-12-16T20:41:37Z",
   "contracts": {
     "CL": {
       "symbol": "CL",
@@ -7,11 +7,11 @@
       "name": "WTI Crude Oil",
       "category": "Energy",
       "date": "2026-12-16",
-      "latest": 76.5199966430664,
+      "latest": 78.83999633789062,
       "open": 76.0999984741211,
-      "high": 76.73999786376953,
+      "high": 78.91999816894531,
       "low": 75.80999755859375,
-      "volume": 9741.0,
+      "volume": 146203.0,
       "previous": 76.08000183105469,
       "history": [
         {
@@ -528,15 +528,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 76.5199966430664,
+          "latest": 78.83999633789062,
           "open": 76.0999984741211,
-          "high": 76.73999786376953,
+          "high": 78.91999816894531,
           "low": 75.80999755859375,
-          "volume": 9741.0
+          "volume": 146203.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:22Z",
+      "lastChecked": "2026-12-16T20:41:29Z",
       "status": "current"
     },
     "BZ": {
@@ -545,11 +545,11 @@
       "name": "Brent Crude Oil",
       "category": "Energy",
       "date": "2026-12-16",
-      "latest": 82.36000061035156,
+      "latest": 85.02999877929688,
       "open": 81.95999908447266,
-      "high": 82.55999755859375,
+      "high": 85.06999969482422,
       "low": 81.68000030517578,
-      "volume": 1585.0,
+      "volume": 15983.0,
       "previous": 83.16999816894531,
       "history": [
         {
@@ -1066,15 +1066,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 82.36000061035156,
+          "latest": 85.02999877929688,
           "open": 81.95999908447266,
-          "high": 82.55999755859375,
+          "high": 85.06999969482422,
           "low": 81.68000030517578,
-          "volume": 1585.0
+          "volume": 15983.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:22Z",
+      "lastChecked": "2026-12-16T20:41:29Z",
       "status": "current"
     },
     "NG": {
@@ -1083,11 +1083,11 @@
       "name": "Natural Gas",
       "category": "Energy",
       "date": "2026-12-16",
-      "latest": 3.878000020980835,
+      "latest": 3.9159998893737793,
       "open": 3.880000114440918,
-      "high": 3.934999942779541,
+      "high": 4.0320000648498535,
       "low": 3.865999937057495,
-      "volume": 4541.0,
+      "volume": 128137.0,
       "previous": 3.8519999980926514,
       "history": [
         {
@@ -1604,15 +1604,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 3.878000020980835,
+          "latest": 3.9159998893737793,
           "open": 3.880000114440918,
-          "high": 3.934999942779541,
+          "high": 4.0320000648498535,
           "low": 3.865999937057495,
-          "volume": 4541.0
+          "volume": 128137.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/NG%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:22Z",
+      "lastChecked": "2026-12-16T20:41:30Z",
       "status": "current"
     },
     "RB": {
@@ -1621,11 +1621,11 @@
       "name": "RBOB Gasoline",
       "category": "Energy",
       "date": "2026-12-16",
-      "latest": 2.338200092315674,
+      "latest": 2.4159998893737793,
       "open": 2.3255999088287354,
-      "high": 2.3433001041412354,
+      "high": 2.4193999767303467,
       "low": 2.3125998973846436,
-      "volume": 1265.0,
+      "volume": 41336.0,
       "previous": 2.310699939727783,
       "history": [
         {
@@ -2142,15 +2142,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 2.338200092315674,
+          "latest": 2.4159998893737793,
           "open": 2.3255999088287354,
-          "high": 2.3433001041412354,
+          "high": 2.4193999767303467,
           "low": 2.3125998973846436,
-          "volume": 1265.0
+          "volume": 41336.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/RB%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:22Z",
+      "lastChecked": "2026-12-16T20:41:30Z",
       "status": "current"
     },
     "HO": {
@@ -2159,11 +2159,11 @@
       "name": "Heating Oil / ULSD",
       "category": "Energy",
       "date": "2026-12-16",
-      "latest": 3.1359000205993652,
+      "latest": 3.2558000087738037,
       "open": 3.1415998935699463,
-      "high": 3.1498000621795654,
-      "low": 3.1280999183654785,
-      "volume": 926.0,
+      "high": 3.2574000358581543,
+      "low": 3.0815999507904053,
+      "volume": 39029.0,
       "previous": 3.1342999935150146,
       "history": [
         {
@@ -2680,15 +2680,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 3.1359000205993652,
+          "latest": 3.2558000087738037,
           "open": 3.1415998935699463,
-          "high": 3.1498000621795654,
-          "low": 3.1280999183654785,
-          "volume": 926.0
+          "high": 3.2574000358581543,
+          "low": 3.0815999507904053,
+          "volume": 39029.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/HO%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:23Z",
+      "lastChecked": "2026-12-16T20:41:31Z",
       "status": "current"
     },
     "GC": {
@@ -2697,11 +2697,11 @@
       "name": "Gold",
       "category": "Metals",
       "date": "2026-12-16",
-      "latest": 3712.89990234375,
+      "latest": 3670.300048828125,
       "open": 3725.0,
       "high": 3727.199951171875,
-      "low": 3691.60009765625,
-      "volume": 18711.0,
+      "low": 3632.699951171875,
+      "volume": 107780.0,
       "previous": 3738.10009765625,
       "history": [
         {
@@ -3218,15 +3218,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 3712.89990234375,
+          "latest": 3670.300048828125,
           "open": 3725.0,
           "high": 3727.199951171875,
-          "low": 3691.60009765625,
-          "volume": 18711.0
+          "low": 3632.699951171875,
+          "volume": 107780.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:23Z",
+      "lastChecked": "2026-12-16T20:41:31Z",
       "status": "current"
     },
     "SI": {
@@ -3235,11 +3235,11 @@
       "name": "Silver",
       "category": "Metals",
       "date": "2026-12-16",
-      "latest": 42.95000076293945,
+      "latest": 42.459999084472656,
       "open": 42.974998474121094,
       "high": 43.02000045776367,
-      "low": 42.150001525878906,
-      "volume": 6089.0,
+      "low": 41.54499816894531,
+      "volume": 34827.0,
       "previous": 42.9379997253418,
       "history": [
         {
@@ -3756,15 +3756,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 42.95000076293945,
+          "latest": 42.459999084472656,
           "open": 42.974998474121094,
           "high": 43.02000045776367,
-          "low": 42.150001525878906,
-          "volume": 6089.0
+          "low": 41.54499816894531,
+          "volume": 34827.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:23Z",
+      "lastChecked": "2026-12-16T20:41:32Z",
       "status": "current"
     },
     "HG": {
@@ -3773,11 +3773,11 @@
       "name": "Copper",
       "category": "Metals",
       "date": "2026-12-16",
-      "latest": 5.354000091552734,
+      "latest": 5.333499908447266,
       "open": 5.322999954223633,
       "high": 5.372000217437744,
       "low": 5.266499996185303,
-      "volume": 6093.0,
+      "volume": 37546.0,
       "previous": 5.243500232696533,
       "history": [
         {
@@ -4294,15 +4294,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 5.354000091552734,
+          "latest": 5.333499908447266,
           "open": 5.322999954223633,
           "high": 5.372000217437744,
           "low": 5.266499996185303,
-          "volume": 6093.0
+          "volume": 37546.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:23Z",
+      "lastChecked": "2026-12-16T20:41:32Z",
       "status": "current"
     },
     "PL": {
@@ -4311,11 +4311,11 @@
       "name": "Platinum",
       "category": "Metals",
       "date": "2026-12-16",
-      "latest": 1288.699951171875,
+      "latest": 1279.0999755859375,
       "open": 1296.0999755859375,
       "high": 1298.5999755859375,
-      "low": 1274.699951171875,
-      "volume": 3451.0,
+      "low": 1253.9000244140625,
+      "volume": 28279.0,
       "previous": 1305.5999755859375,
       "history": [
         {
@@ -4832,15 +4832,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 1288.699951171875,
+          "latest": 1279.0999755859375,
           "open": 1296.0999755859375,
           "high": 1298.5999755859375,
-          "low": 1274.699951171875,
-          "volume": 3451.0
+          "low": 1253.9000244140625,
+          "volume": 28279.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/PL%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:24Z",
+      "lastChecked": "2026-12-16T20:41:32Z",
       "status": "current"
     },
     "ES": {
@@ -4849,11 +4849,11 @@
       "name": "S&P 500 E-mini",
       "category": "Equity Index",
       "date": "2026-12-16",
-      "latest": 7005.5,
+      "latest": 7043.5,
       "open": 6968.0,
-      "high": 7010.25,
+      "high": 7058.5,
       "low": 6922.25,
-      "volume": 139731.0,
+      "volume": 1743162.0,
       "previous": 6899.0,
       "history": [
         {
@@ -5370,15 +5370,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 7005.5,
+          "latest": 7043.5,
           "open": 6968.0,
-          "high": 7010.25,
+          "high": 7058.5,
           "low": 6922.25,
-          "volume": 139731.0
+          "volume": 1743162.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:24Z",
+      "lastChecked": "2026-12-16T20:41:33Z",
       "status": "current"
     },
     "NQ": {
@@ -5387,11 +5387,11 @@
       "name": "Nasdaq-100 E-mini",
       "category": "Equity Index",
       "date": "2026-12-16",
-      "latest": 26330.5,
+      "latest": 26588.25,
       "open": 26067.5,
-      "high": 26346.75,
+      "high": 26646.25,
       "low": 25811.5,
-      "volume": 84634.0,
+      "volume": 653382.0,
       "previous": 25748.5,
       "history": [
         {
@@ -5908,15 +5908,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 26330.5,
+          "latest": 26588.25,
           "open": 26067.5,
-          "high": 26346.75,
+          "high": 26646.25,
           "low": 25811.5,
-          "volume": 84634.0
+          "volume": 653382.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:24Z",
+      "lastChecked": "2026-12-16T20:41:33Z",
       "status": "current"
     },
     "YM": {
@@ -5925,11 +5925,11 @@
       "name": "Dow E-mini",
       "category": "Equity Index",
       "date": "2026-12-16",
-      "latest": 48243.0,
+      "latest": 48371.0,
       "open": 48152.0,
-      "high": 48301.0,
+      "high": 48501.0,
       "low": 47892.0,
-      "volume": 11058.0,
+      "volume": 82232.0,
       "previous": 47757.0,
       "history": [
         {
@@ -6446,15 +6446,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 48243.0,
+          "latest": 48371.0,
           "open": 48152.0,
-          "high": 48301.0,
+          "high": 48501.0,
           "low": 47892.0,
-          "volume": 11058.0
+          "volume": 82232.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/YM%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:24Z",
+      "lastChecked": "2026-12-16T20:41:33Z",
       "status": "current"
     },
     "RTY": {
@@ -6463,11 +6463,11 @@
       "name": "Russell 2000 E-mini",
       "category": "Equity Index",
       "date": "2026-12-16",
-      "latest": 2616.699951171875,
+      "latest": 2630.199951171875,
       "open": 2609.0,
-      "high": 2619.300048828125,
-      "low": 2595.89990234375,
-      "volume": 13877.0,
+      "high": 2634.39990234375,
+      "low": 2594.5,
+      "volume": 206024.0,
       "previous": 2588.60009765625,
       "history": [
         {
@@ -6984,15 +6984,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 2616.699951171875,
+          "latest": 2630.199951171875,
           "open": 2609.0,
-          "high": 2619.300048828125,
-          "low": 2595.89990234375,
-          "volume": 13877.0
+          "high": 2634.39990234375,
+          "low": 2594.5,
+          "volume": 206024.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/RTY%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:25Z",
+      "lastChecked": "2026-12-16T20:41:34Z",
       "status": "current"
     },
     "ZT": {
@@ -7001,11 +7001,11 @@
       "name": "2-Year Treasury Note",
       "category": "Rates & FX",
       "date": "2026-12-16",
-      "latest": 102.05859375,
+      "latest": 102.0234375,
       "open": 102.09765625,
-      "high": 102.12890625,
-      "low": 102.05859375,
-      "volume": 80416.0,
+      "high": 102.1484375,
+      "low": 102.00390625,
+      "volume": 951174.0,
       "previous": 102.15234375,
       "history": [
         {
@@ -7522,15 +7522,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 102.05859375,
+          "latest": 102.0234375,
           "open": 102.09765625,
-          "high": 102.12890625,
-          "low": 102.05859375,
-          "volume": 80416.0
+          "high": 102.1484375,
+          "low": 102.00390625,
+          "volume": 951174.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZT%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:25Z",
+      "lastChecked": "2026-12-16T20:41:34Z",
       "status": "current"
     },
     "ZN": {
@@ -7539,11 +7539,11 @@
       "name": "10-Year Treasury Note",
       "category": "Rates & FX",
       "date": "2026-12-16",
-      "latest": 107.0,
+      "latest": 106.734375,
       "open": 107.109375,
       "high": 107.21875,
-      "low": 106.96875,
-      "volume": 111526.0,
+      "low": 106.640625,
+      "volume": 1533359.0,
       "previous": 107.1875,
       "history": [
         {
@@ -8060,15 +8060,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 107.0,
+          "latest": 106.734375,
           "open": 107.109375,
           "high": 107.21875,
-          "low": 106.96875,
-          "volume": 111526.0
+          "low": 106.640625,
+          "volume": 1533359.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZN%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:25Z",
+      "lastChecked": "2026-12-16T20:41:34Z",
       "status": "current"
     },
     "ZB": {
@@ -8077,11 +8077,11 @@
       "name": "30-Year Treasury Bond",
       "category": "Rates & FX",
       "date": "2026-12-16",
-      "latest": 108.15625,
+      "latest": 107.5,
       "open": 108.28125,
       "high": 108.5625,
-      "low": 108.03125,
-      "volume": 30066.0,
+      "low": 107.1875,
+      "volume": 373775.0,
       "previous": 108.78125,
       "history": [
         {
@@ -8598,15 +8598,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 108.15625,
+          "latest": 107.5,
           "open": 108.28125,
           "high": 108.5625,
-          "low": 108.03125,
-          "volume": 30066.0
+          "low": 107.1875,
+          "volume": 373775.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZB%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:25Z",
+      "lastChecked": "2026-12-16T20:41:35Z",
       "status": "current"
     },
     "DX": {
@@ -8615,12 +8615,12 @@
       "name": "U.S. Dollar Index",
       "category": "Rates & FX",
       "date": "2026-12-16",
-      "latest": 106.01899719238281,
+      "latest": 106.59100341796875,
       "open": 105.81500244140625,
-      "high": 106.02200317382812,
+      "high": 106.6500015258789,
       "low": 105.7969970703125,
       "volume": 0.0,
-      "previous": 105.91999816894531,
+      "previous": 105.72000122070312,
       "history": [
         {
           "date": "2026-09-16",
@@ -9127,16 +9127,24 @@
           "volume": 0.0
         },
         {
+          "date": "2026-12-15",
+          "latest": 105.72000122070312,
+          "open": 105.95999908447266,
+          "high": 106.11000061035156,
+          "low": 105.66999816894531,
+          "volume": 0.0
+        },
+        {
           "date": "2026-12-16",
-          "latest": 106.01899719238281,
+          "latest": 106.59100341796875,
           "open": 105.81500244140625,
-          "high": 106.02200317382812,
+          "high": 106.6500015258789,
           "low": 105.7969970703125,
           "volume": 0.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:26Z",
+      "lastChecked": "2026-12-16T20:41:35Z",
       "status": "current"
     },
     "ZC": {
@@ -9145,11 +9153,11 @@
       "name": "Corn",
       "category": "Agriculture",
       "date": "2026-12-16",
-      "latest": 442.5,
+      "latest": 437.5,
       "open": 443.75,
       "high": 444.5,
-      "low": 441.25,
-      "volume": 5003.0,
+      "low": 437.5,
+      "volume": 157498.0,
       "previous": 443.75,
       "history": [
         {
@@ -9666,15 +9674,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 442.5,
+          "latest": 437.5,
           "open": 443.75,
           "high": 444.5,
-          "low": 441.25,
-          "volume": 5003.0
+          "low": 437.5,
+          "volume": 157498.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:26Z",
+      "lastChecked": "2026-12-16T20:41:36Z",
       "status": "current"
     },
     "ZW": {
@@ -9683,11 +9691,11 @@
       "name": "Wheat",
       "category": "Agriculture",
       "date": "2026-12-16",
-      "latest": 559.5,
+      "latest": 546.25,
       "open": 563.25,
       "high": 563.75,
-      "low": 558.0,
-      "volume": 3509.0,
+      "low": 546.0,
+      "volume": 80416.0,
       "previous": 562.75,
       "history": [
         {
@@ -10204,15 +10212,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 559.5,
+          "latest": 546.25,
           "open": 563.25,
           "high": 563.75,
-          "low": 558.0,
-          "volume": 3509.0
+          "low": 546.0,
+          "volume": 80416.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:26Z",
+      "lastChecked": "2026-12-16T20:41:36Z",
       "status": "current"
     },
     "ZS": {
@@ -10221,11 +10229,11 @@
       "name": "Soybeans",
       "category": "Agriculture",
       "date": "2026-12-16",
-      "latest": 1244.75,
+      "latest": 1234.5,
       "open": 1241.75,
-      "high": 1246.0,
-      "low": 1240.0,
-      "volume": 9704.0,
+      "high": 1247.25,
+      "low": 1231.75,
+      "volume": 113738.0,
       "previous": 1240.5,
       "history": [
         {
@@ -10742,15 +10750,15 @@
         },
         {
           "date": "2026-12-16",
-          "latest": 1244.75,
+          "latest": 1234.5,
           "open": 1241.75,
-          "high": 1246.0,
-          "low": 1240.0,
-          "volume": 9704.0
+          "high": 1247.25,
+          "low": 1231.75,
+          "volume": 113738.0
         }
       ],
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/ZS%3DF?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits",
-      "lastChecked": "2026-12-16T05:29:26Z",
+      "lastChecked": "2026-12-16T20:41:36Z",
       "status": "current"
     }
   }
