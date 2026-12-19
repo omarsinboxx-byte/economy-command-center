@@ -1,27 +1,40 @@
 {
-  "startedAt": "2026-12-18T17:12:28Z",
+  "startedAt": "2026-12-19T16:21:06Z",
   "datasets": {
     "economy": {
-      "status": "ok",
-      "lastChecked": "2026-12-18T17:14:35Z",
-      "updatedItems": 14,
-      "errors": []
+      "status": "partial",
+      "lastChecked": "2026-12-19T16:23:14Z",
+      "updatedItems": 2,
+      "errors": [
+        "UNRATE: HTTP Error 403: Forbidden",
+        "PAYEMS: HTTP Error 403: Forbidden",
+        "ICSA: HTTP Error 403: Forbidden",
+        "DFF: HTTP Error 403: Forbidden",
+        "DGS3MO: HTTP Error 403: Forbidden",
+        "DGS1: HTTP Error 403: Forbidden",
+        "DGS2: HTTP Error 403: Forbidden",
+        "MORTGAGE30US: HTTP Error 403: Forbidden",
+        "HOUST: HTTP Error 403: Forbidden",
+        "DCOILWTICO: HTTP Error 403: Forbidden",
+        "DTWEXBGS: HTTP Error 403: Forbidden",
+        "VIXCLS: HTTP Error 403: Forbidden"
+      ]
     },
     "futures": {
       "status": "ok",
-      "lastChecked": "2026-12-18T17:14:40Z",
+      "lastChecked": "2026-12-19T16:23:21Z",
       "updatedItems": 20,
       "errors": []
     },
     "rates": {
       "status": "ok",
-      "lastChecked": "2026-12-18T17:14:40Z",
+      "lastChecked": "2026-12-19T16:23:21Z",
       "updatedItems": 4,
       "errors": [],
       "note": "HYSA/CD/card/auto/HELOC stay as reference snapshots until a durable provider is configured."
     }
   },
-  "updated": "2026-12-18T17:14:40Z",
-  "completedAt": "2026-12-18T17:14:40Z",
-  "overall": "ok"
+  "updated": "2026-12-19T16:23:21Z",
+  "completedAt": "2026-12-19T16:23:21Z",
+  "overall": "partial"
 }
