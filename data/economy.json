@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:23:14Z",
+  "updated": "2026-12-20T16:38:29Z",
   "series": {
     "CPIAUCSL": {
       "id": "CPIAUCSL",
@@ -1690,7 +1690,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-      "lastChecked": "2026-12-19T16:21:14Z",
+      "lastChecked": "2026-12-20T16:36:35Z",
       "status": "current"
     },
     "UNRATE": {
@@ -3382,7 +3382,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
-      "lastChecked": "2026-12-19T16:21:22Z",
+      "lastChecked": "2026-12-20T16:36:43Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -5075,7 +5075,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
-      "lastChecked": "2026-12-19T16:21:31Z",
+      "lastChecked": "2026-12-20T16:36:51Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -6768,21 +6768,17 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
-      "lastChecked": "2026-12-19T16:21:41Z",
+      "lastChecked": "2026-12-20T16:37:00Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
     "DFF": {
       "id": "DFF",
       "name": "Effective Fed Funds Rate",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "latest": 4.14,
       "previous": 4.14,
       "history": [
-        {
-          "date": "2025-10-23",
-          "value": 4.11
-        },
         {
           "date": "2025-10-24",
           "value": 4.11
@@ -8458,12 +8454,15 @@
         {
           "date": "2026-12-16",
           "value": 4.14
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.14
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
-      "lastChecked": "2026-12-19T16:21:51Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-20T16:37:08Z",
+      "status": "current"
     },
     "DGS3MO": {
       "id": "DGS3MO",
@@ -10154,7 +10153,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-      "lastChecked": "2026-12-19T16:22:00Z",
+      "lastChecked": "2026-12-20T16:37:19Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -11847,7 +11846,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS1",
-      "lastChecked": "2026-12-19T16:22:08Z",
+      "lastChecked": "2026-12-20T16:37:28Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -13540,7 +13539,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "lastChecked": "2026-12-19T16:22:18Z",
+      "lastChecked": "2026-12-20T16:37:36Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -15233,8 +15232,9 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "lastChecked": "2026-12-19T16:22:27Z",
-      "status": "current"
+      "lastChecked": "2026-12-20T16:37:45Z",
+      "status": "warning",
+      "error": "HTTP Error 403: Forbidden"
     },
     "MORTGAGE30US": {
       "id": "MORTGAGE30US",
@@ -16925,7 +16925,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
-      "lastChecked": "2026-12-19T16:22:35Z",
+      "lastChecked": "2026-12-20T16:37:54Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -18618,7 +18618,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
-      "lastChecked": "2026-12-19T16:22:45Z",
+      "lastChecked": "2026-12-20T16:38:05Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -20311,7 +20311,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
-      "lastChecked": "2026-12-19T16:22:56Z",
+      "lastChecked": "2026-12-20T16:38:13Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -22004,7 +22004,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-      "lastChecked": "2026-12-19T16:23:04Z",
+      "lastChecked": "2026-12-20T16:38:21Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -23697,7 +23697,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "lastChecked": "2026-12-19T16:23:14Z",
+      "lastChecked": "2026-12-20T16:38:29Z",
       "status": "warning",
       "error": "HTTP Error 403: Forbidden"
     }
