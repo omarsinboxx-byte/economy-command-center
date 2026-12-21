@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:38:29Z",
+  "updated": "2026-12-21T20:39:26Z",
   "series": {
     "CPIAUCSL": {
       "id": "CPIAUCSL",
@@ -1690,7 +1690,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-      "lastChecked": "2026-12-20T16:36:35Z",
+      "lastChecked": "2026-12-21T20:39:22Z",
       "status": "current"
     },
     "UNRATE": {
@@ -3382,9 +3382,8 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
-      "lastChecked": "2026-12-20T16:36:43Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:22Z",
+      "status": "current"
     },
     "PAYEMS": {
       "id": "PAYEMS",
@@ -5075,9 +5074,8 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
-      "lastChecked": "2026-12-20T16:36:51Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:22Z",
+      "status": "current"
     },
     "ICSA": {
       "id": "ICSA",
@@ -6768,9 +6766,8 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
-      "lastChecked": "2026-12-20T16:37:00Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:23Z",
+      "status": "current"
     },
     "DFF": {
       "id": "DFF",
@@ -8461,20 +8458,16 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
-      "lastChecked": "2026-12-20T16:37:08Z",
+      "lastChecked": "2026-12-21T20:39:23Z",
       "status": "current"
     },
     "DGS3MO": {
       "id": "DGS3MO",
       "name": "3-Month Treasury Yield",
-      "date": "2026-12-16",
-      "latest": 4.39,
+      "date": "2026-12-17",
+      "latest": 4.4,
       "previous": 4.39,
       "history": [
-        {
-          "date": "2025-04-11",
-          "value": 4.34
-        },
         {
           "date": "2025-04-14",
           "value": 4.33
@@ -10150,24 +10143,23 @@
         {
           "date": "2026-12-16",
           "value": 4.39
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.4
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-      "lastChecked": "2026-12-20T16:37:19Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:23Z",
+      "status": "current"
     },
     "DGS1": {
       "id": "DGS1",
       "name": "1-Year Treasury Yield",
-      "date": "2026-12-16",
-      "latest": 4.69,
-      "previous": 4.67,
+      "date": "2026-12-17",
+      "latest": 4.73,
+      "previous": 4.69,
       "history": [
-        {
-          "date": "2025-04-11",
-          "value": 4.04
-        },
         {
           "date": "2025-04-14",
           "value": 3.99
@@ -11843,24 +11835,23 @@
         {
           "date": "2026-12-16",
           "value": 4.69
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.73
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS1",
-      "lastChecked": "2026-12-20T16:37:28Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:24Z",
+      "status": "current"
     },
     "DGS2": {
       "id": "DGS2",
       "name": "2-Year Treasury Yield",
-      "date": "2026-12-16",
-      "latest": 4.71,
-      "previous": 4.67,
+      "date": "2026-12-17",
+      "latest": 4.81,
+      "previous": 4.71,
       "history": [
-        {
-          "date": "2025-04-11",
-          "value": 3.96
-        },
         {
           "date": "2025-04-14",
           "value": 3.84
@@ -13536,12 +13527,15 @@
         {
           "date": "2026-12-16",
           "value": 4.71
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.81
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "lastChecked": "2026-12-20T16:37:36Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:24Z",
+      "status": "current"
     },
     "DGS10": {
       "id": "DGS10",
@@ -15232,9 +15226,8 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "lastChecked": "2026-12-20T16:37:45Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:24Z",
+      "status": "current"
     },
     "MORTGAGE30US": {
       "id": "MORTGAGE30US",
@@ -16925,9 +16918,8 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
-      "lastChecked": "2026-12-20T16:37:54Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:25Z",
+      "status": "current"
     },
     "HOUST": {
       "id": "HOUST",
@@ -18618,9 +18610,8 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
-      "lastChecked": "2026-12-20T16:38:05Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:25Z",
+      "status": "current"
     },
     "DCOILWTICO": {
       "id": "DCOILWTICO",
@@ -20311,9 +20302,8 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
-      "lastChecked": "2026-12-20T16:38:13Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:25Z",
+      "status": "current"
     },
     "DTWEXBGS": {
       "id": "DTWEXBGS",
@@ -22004,21 +21994,16 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-      "lastChecked": "2026-12-20T16:38:21Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:26Z",
+      "status": "current"
     },
     "VIXCLS": {
       "id": "VIXCLS",
       "name": "VIX",
-      "date": "2026-12-17",
-      "latest": 20.38,
-      "previous": 23.77,
+      "date": "2026-12-18",
+      "latest": 17.39,
+      "previous": 20.38,
       "history": [
-        {
-          "date": "2025-05-06",
-          "value": 24.76
-        },
         {
           "date": "2025-05-07",
           "value": 23.55
@@ -23694,12 +23679,15 @@
         {
           "date": "2026-12-17",
           "value": 20.38
+        },
+        {
+          "date": "2026-12-18",
+          "value": 17.39
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "lastChecked": "2026-12-20T16:38:29Z",
-      "status": "warning",
-      "error": "HTTP Error 403: Forbidden"
+      "lastChecked": "2026-12-21T20:39:26Z",
+      "status": "current"
     }
   }
 }
