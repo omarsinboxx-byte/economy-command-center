@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:52:11Z",
+  "updated": "2026-12-29T19:29:03Z",
   "series": {
     "CPIAUCSL": {
       "id": "CPIAUCSL",
@@ -1690,7 +1690,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-      "lastChecked": "2026-12-28T21:52:07Z",
+      "lastChecked": "2026-12-29T19:29:00Z",
       "status": "current"
     },
     "UNRATE": {
@@ -3382,7 +3382,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
-      "lastChecked": "2026-12-28T21:52:07Z",
+      "lastChecked": "2026-12-29T19:29:01Z",
       "status": "current"
     },
     "PAYEMS": {
@@ -5074,7 +5074,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
-      "lastChecked": "2026-12-28T21:52:08Z",
+      "lastChecked": "2026-12-29T19:29:01Z",
       "status": "current"
     },
     "ICSA": {
@@ -6766,7 +6766,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA",
-      "lastChecked": "2026-12-28T21:52:08Z",
+      "lastChecked": "2026-12-29T19:29:01Z",
       "status": "current"
     },
     "DFF": {
@@ -8458,7 +8458,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
-      "lastChecked": "2026-12-28T21:52:08Z",
+      "lastChecked": "2026-12-29T19:29:01Z",
       "status": "current"
     },
     "DGS3MO": {
@@ -10150,7 +10150,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO",
-      "lastChecked": "2026-12-28T21:52:08Z",
+      "lastChecked": "2026-12-29T19:29:01Z",
       "status": "current"
     },
     "DGS1": {
@@ -11842,7 +11842,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS1",
-      "lastChecked": "2026-12-28T21:52:09Z",
+      "lastChecked": "2026-12-29T19:29:02Z",
       "status": "current"
     },
     "DGS2": {
@@ -13534,7 +13534,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
-      "lastChecked": "2026-12-28T21:52:09Z",
+      "lastChecked": "2026-12-29T19:29:02Z",
       "status": "current"
     },
     "DGS10": {
@@ -15226,7 +15226,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-      "lastChecked": "2026-12-28T21:52:10Z",
+      "lastChecked": "2026-12-29T19:29:02Z",
       "status": "current"
     },
     "MORTGAGE30US": {
@@ -16918,7 +16918,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
-      "lastChecked": "2026-12-28T21:52:10Z",
+      "lastChecked": "2026-12-29T19:29:02Z",
       "status": "current"
     },
     "HOUST": {
@@ -18610,7 +18610,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST",
-      "lastChecked": "2026-12-28T21:52:10Z",
+      "lastChecked": "2026-12-29T19:29:02Z",
       "status": "current"
     },
     "DCOILWTICO": {
@@ -20302,7 +20302,7 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
-      "lastChecked": "2026-12-28T21:52:10Z",
+      "lastChecked": "2026-12-29T19:29:02Z",
       "status": "current"
     },
     "DTWEXBGS": {
@@ -21994,20 +21994,16 @@
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
-      "lastChecked": "2026-12-28T21:52:11Z",
+      "lastChecked": "2026-12-29T19:29:03Z",
       "status": "current"
     },
     "VIXCLS": {
       "id": "VIXCLS",
       "name": "VIX",
-      "date": "2026-12-24",
-      "latest": 14.82,
-      "previous": 15.68,
+      "date": "2026-12-28",
+      "latest": 15.43,
+      "previous": 14.82,
       "history": [
-        {
-          "date": "2025-05-13",
-          "value": 18.22
-        },
         {
           "date": "2025-05-14",
           "value": 18.62
@@ -23683,10 +23679,14 @@
         {
           "date": "2026-12-24",
           "value": 14.82
+        },
+        {
+          "date": "2026-12-28",
+          "value": 15.43
         }
       ],
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
-      "lastChecked": "2026-12-28T21:52:11Z",
+      "lastChecked": "2026-12-29T19:29:03Z",
       "status": "current"
     }
   }
